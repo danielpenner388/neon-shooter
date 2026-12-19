@@ -16,6 +16,6 @@ SUPABASE_URL: 'https://vgubvqffeujljlccgazo.supabase.co',
   SUPABASE_KEY: 'sb_publishable_fECwELvgim5PVMOqwY4Axg_AoiuRCYF',
 
   // כתובת פנימית להתחברות – השחקנים לא רואים אותה. אין צורך לשנות.
-  //EMAIL_DOMAIN: 'neon-shooter.game'
-EMAIL_DOMAIN: 'danielpenner388@gmail.com'
+  EMAIL_DOMAIN: 'neon-shooter.game'
+//EMAIL_DOMAIN: 'danielpenner388@gmail.com'
 };
